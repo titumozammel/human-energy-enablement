@@ -136,7 +136,7 @@ Read the document in sequence only if useful. Follow the question map when you h
 | What information would let us decide? | Establish | Owner, analyst | [Establish](#establish-from-unknown-to-a-decision) | What to collect, by whom, and by when |
 | Does practice meet an agreed requirement? | Verify | Auditor, governance lead | [Audit route](#verify-practice-against-a-standard) | Whether there is a finding and what correction is needed |
 | Is a control necessary, excessive, or obsolete? | Test legitimacy and proportionality | Owner, risk lead | [Constraint necessity](#test-the-constraint-before-changing-it): testing purpose and safeguards before changing a control | Retain, redesign, escalate, or test an alternative |
-| Was capacity expenditure justified, and can we meet next-cycle demand? | Separate justification from coverage | Owner, planner | [Two separate checks](#justified-expenditure-and-future-coverage) | Whether to proceed, protect, recover, reschedule, or investigate |
+| Was capacity spent justified, and can we meet next-cycle demand? | Separate justification from coverage | Owner, planner | [Two separate checks](#justified-expenditure-and-future-coverage) | Whether to proceed, protect, recover, reschedule, or investigate |
 | How do enabling conditions differ from decision quality? | Separate decision assessments | Owner, learner, auditor | [Four decision concepts](#the-decision-point) | What to improve and what evidence to review |
 | How do I decide faster without hiding uncertainty? | Scale effort to consequences | Owner, practitioner | [Decision speed and review](#decision-speed-and-review): scaling effort to consequences | Whether to decide now, run a small test, or escalate |
 | How do EX, CX, and Sustainable Growth connect? | Trace mechanisms and consequences | Owner, HR, service lead | [EX and CX](#employee-experience-customer-experience-and-sustainable-growth) | What to investigate and monitor beyond a satisfaction score |
@@ -381,7 +381,7 @@ Use a short record for a small reversible decision and a fuller one for conseque
 | Options | Retain current practice, enable, develop, connect, protect/recover, change demand, or gather evidence |
 | Choice and reasons | Why is this option proportionate given benefits, costs, opportunity costs, and uncertainty? |
 | Safeguards | Legitimate controls, adverse-effect measures, stop/pause triggers, and reversal authority |
-| Justification and coverage | Was expenditure warranted; is the next cycle Covered, Fragile, Not covered, or Unknown? |
+| Justification and coverage | Was the capacity spent warranted; is the next cycle Covered, Fragile, Not covered, or Unknown? |
 | Responsibility | Decision owner, implementation owner, reviewer, required authority, and due dates |
 | Review | Implementation check; application, quality, cost, workload transfer, and future-coverage measures |
 | Capacity destination | If release occurs, intended use, owner, reassignment rule, and follow-up |
@@ -439,7 +439,7 @@ Readers are invited to recognize HEE’s questions and reasoning in the author�
 
 The [HEE Case Studies](https://github.com/titumozammel/hee-case-studies) gives eight examples from the author’s experience (one at RR Transport, one at Bismillah Transport, and six at AKG). HEE was not named when they happened. Case 7 concerns enabling internal infrastructure capability by broadening an engineer’s operating role. It is a relevant practice illustration, not an independent test of HEEn.
 
-The companion record marks vendor cost avoided and internal time as Not recorded; net savings are therefore Unknown. For this case it also does not document where released capacity went or assess future coverage. Do not use the case to claim proven cost savings, successful protection, or sustainable growth. Its retrospective interpretation can motivate a study; it cannot validate the six pillars or establish superiority over an existing explanation.
+The companion record marks vendor cost avoided and internal time as Not recorded; net savings are therefore Unknown. For this case it also does not document where released capacity went or assess future coverage. Do not use the case to claim proven cost savings, successful protection, or Sustainable Growth. Its retrospective interpretation can motivate a study; it cannot validate the six pillars or establish superiority over an existing explanation.
 
 The author remains Chief Innovation Officer at AKG. His operational involvement and originator role are material to interpreting the practice accounts. Research use requires appropriate authority, confidentiality, provenance, and access arrangements; no access is implied here.
 
