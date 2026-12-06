@@ -9,31 +9,33 @@
 **Initial publication date: 31 October 2026**  
 [HEE Core](https://github.com/titumozammel/human-energy-economics) · [Author profile](https://github.com/titumozammel) · [HEE Case Studies](https://github.com/titumozammel/hee-case-studies) · [OSF](https://github.com/titumozammel/operational-silence-framework) · [3C](https://github.com/titumozammel/3c-strategic-approach) · [5R Cascade](https://github.com/titumozammel/5r-cascade-framework) · [HEEn](https://github.com/titumozammel/human-energy-enablement) · [EES](https://github.com/titumozammel/execution-excellence-system)
 
-**In 60 seconds.** When work stalls, distinguish missing capability from insufficient usable capacity, poor connection or blocked application. HEEn focuses on the conditions that prevent existing capability from being applied. Missing skill and blocked application call for different responses—and may coexist. → [Use it today](#use-it-today)
+**In 60 seconds.** When work stalls, is capability missing, is usable capacity insufficient, is connection weak, or is application blocked? HEEn focuses on the conditions that prevent existing capability from being applied. Missing skill and blocked application call for different responses—and may coexist. → [A situation to consider](#use-it-today)
 
-> **Status.** HEEn comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. Try it in your context, and tell the author what you find.
+> **Status.** HEEn comes from the author’s practice. Examples marked [Illustrative] are invented. Author-reported results have not been independently verified. You are welcome to examine whether it fits your context, and to tell the author what you find.
 
-**Start here:** **[Use it today](#use-it-today)** is the front door: three questions and a worked example. Then use the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
+**A possible starting point:** **[A situation to consider](#use-it-today)** is the front door: three questions and a worked example. Other possible entry points include the [Reader’s guide](#readers-guide) for your role, or [Find your question](#find-your-question). The other sections, such as [Status and evidence](#status-and-evidence), [Definitions](#definitions-and-distinctions), [Open questions](#research-agenda-and-tests), and [License](#license), are reached from these.
 
 HEEn is readable on its own; cross-references exist because it is one of a family of companion frameworks, not a comprehensive method.
 
-## Use it today
+<a id="use-it-today"></a>
 
-You do not need to know the rest of HEE to use this card. Start with one situation from your own work.
+## A situation to consider
 
-**Use it when:** capable people are in place, but work waits for access, authority, information, or a decision.
+This short section offers questions and an invented example. It can be read independently of the rest of HEE.
 
-**Start with context:** Since when is the work stalled, what is it waiting for, and where? ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+**Where it may fit:** capable people are in place, but work waits for access, authority, information, or a decision.
 
-**Ask:**
+**Context to consider:** Since when is the work stalled, what is it waiting for, and where? ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where))
+
+**Questions to consider:**
 
 1. Is capability missing, is its application blocked—or both?
 2. Which of the six pillars shows evidence: Resource, Structural, Cultural, Decision, Support, Environmental?
 3. Why does the blocking condition exist? Test that before changing it.
 
-**First step this week:** Pick one stalled item. Write who is waiting, for what, and for how many days. Then ask whether the skill is missing or its use is blocked.
+**A possible first step:** One stalled item: who is waiting, for what, and for how many days? Is the skill missing, or its use blocked?
 
-**You get:** a distinction between missing capability, insufficient capacity, disconnected capability, and blocked application, and one bounded action to test.
+**What you may find:** a distinction between missing capability, insufficient capacity, disconnected capability, and blocked application, and one bounded action to test.
 
 ### Explained by example **[Illustrative]**
 
@@ -49,9 +51,9 @@ You do not need to know the rest of HEE to use this card. Start with one situati
 
 **What that tells me.** The capability exists and is blocked. The nearest pillar is *Resource* (she cannot get what she needs at the point of use), and possibly *Structural*.
 
-**Before opening access.** I would ask why access is limited. Suppose it is a license limit. Check with the license and data owners whether an authorized read-only extract could meet her need while preserving the restriction.
+**Before opening access.** I would ask why access is limited. Suppose it is a license limit. I would ask the license and data owners whether an authorized extract could meet her need while preserving the restriction.
 
-**One bounded action.** With license and data-owner approval, trial a weekly read-only extract for one month. Preserve the required restriction.
+**One bounded action.** With license and data-owner approval, one possible trial is a weekly read-only extract for one month, with the required restriction preserved.
 
 **What I would check next cycle.** Did completion improve without more errors, excessive preparation effort or an access breach? If not, what did I miss?
 
@@ -59,9 +61,9 @@ You do not need to know the rest of HEE to use this card. Start with one situati
 
 **Where it does not fit:** enablement does not supply missing capability. Develop the required skill and address any coexisting enablement barriers. HEEn is not a tool for monitoring individuals or ranking performance.
 
-**A useful next step:** before you act, check your decision against the four [Decision Point](#the-decision-point) assessments; afterwards record in a few lines what you saw, what you changed, and what you will check next cycle, then look again.
+The four [Decision Point](#the-decision-point) assessments offer another perspective. A brief review note could capture observations, changes and questions for the next cycle.
 
-**Go deeper:** [Six enablement pillars](#six-enablement-pillars) · [Test the constraint before changing it](#test-the-constraint-before-changing-it) · [One case from question to review](#one-case-from-question-to-review)
+**Further exploration:** [Six enablement pillars](#six-enablement-pillars) · [Test the constraint before changing it](#test-the-constraint-before-changing-it) · [One case from question to review](#one-case-from-question-to-review)
 
 **Not sure this is the right tool?** [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each. · [HEE Core](https://github.com/titumozammel/human-energy-economics)
 
@@ -74,19 +76,19 @@ Capable people can still wait for access, approval, or decisions. This guide sho
 | Audience | What you can take away | Start here | First useful step | Suggested time |
 | --- | --- | --- | --- | --- |
 | **Board and audit committee** | A way to ask whether capable people are blocked from applying what they can do | [Verify: practice against a standard](#verify-practice-against-a-standard). Then skim: [Justified expenditure and future coverage](#justified-expenditure-and-future-coverage) | Ask what enablement barrier was tested before capability was blamed | 10 min |
-| **CEO, C-suite, and owners** | A way to separate a capability gap from an enablement barrier, or both together | [Use it today](#use-it-today), [Owner decision record](#owner-decision-record). Then skim: [Six enablement pillars](#six-enablement-pillars) | Take one case of capable people waiting and ask which pillar is involved | 15 min |
+| **CEO, C-suite, and owners** | A way to separate a capability gap from an enablement barrier, or both together | [A situation to consider](#use-it-today), [Owner decision record](#owner-decision-record). Then skim: [Six enablement pillars](#six-enablement-pillars) | Take one case of capable people waiting and ask which pillar is involved | 15 min |
 | **Operations managers and team leaders** | Six enablement pillars to check before concluding that people need more development | [One case from question to review](#one-case-from-question-to-review), [Six enablement pillars](#six-enablement-pillars). Then skim: [Test the constraint before changing it](#test-the-constraint-before-changing-it) | Check one stalled task against the six pillars | 25 min |
 | **Practitioners and consultants** | A route from symptom to supported explanation, with an audit record | [Investigate: choose the route](#investigate-choose-the-route), [Diagnose: from symptom to supported explanation](#diagnose-from-symptom-to-supported-explanation). Then skim: [Audit example and reusable record](#audit-example-and-reusable-record), [Owner decision record](#owner-decision-record) | Run the diagnose route on one live symptom and record what stays Unknown | 40 min |
 | **Researchers** | Open questions and how HEEn could be tested | [Open questions](#research-agenda-and-tests), then [HEEn: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#heen-research-agenda-and-tests) in Research notes | Choose one open question and plan a fair test | 30 min |
-| **New to HEE** | What enablement means and how it differs from development | [Use it today](#use-it-today), [The question HEEn answers](#the-question-heen-answers). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one stalled task of your own | 10 min |
+| **New to HEE** | What enablement means and how it differs from development | [A situation to consider](#use-it-today), [The question HEEn answers](#the-question-heen-answers). Then skim: [HEE in four questions](#hee-in-four-questions) | Read the worked example and name one stalled task of your own | 10 min |
 
 *Times are suggestions, not measurements. The first useful step is a suggestion; the decision stays yours.*
 
 **Also useful for any role:** [The Decision Point](#the-decision-point) for judging a decision, and [HEE in four questions](#hee-in-four-questions) for the HEE frame before the detail here.
 
-**First step for every role:** write one line each for your Time, Object, and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then use the role row that fits.
+**A possible starting point for any role:** a brief line each for Time, Object and Location ([Start with your context](https://github.com/titumozammel/human-energy-economics#start-with-your-context-when-what-and-where)), then the role row that fits.
 
-**Only five minutes?** Read [Use it today](#use-it-today), then [Six enablement pillars](#six-enablement-pillars).
+**For a brief visit,** [A situation to consider](#use-it-today) and then [Six enablement pillars](#six-enablement-pillars) offer a possible starting point.
 
 **You can defer on a first reading:** the Related approaches note and the Open questions, unless you are a researcher. Read the evidence-status summary before applying the guidance.
 
@@ -126,9 +128,9 @@ Read the document in sequence only if useful. Follow the question map when you h
 
 ## Find your question
 
-| Question | Primary function | Asked by | Answered in | Decision it unlocks |
+| Question | Primary function | Asked by | Answered in | Decision it may inform |
 | --- | --- | --- | --- | --- |
-| Is this the right tool for my situation? | Choose a tool | All readers | [Use it today](#use-it-today): when to use HEEn, three questions, and a worked example | Whether to use HEEn or open another tool |
+| Is this the right tool for my situation? | Choose a tool | All readers | [A situation to consider](#use-it-today): when to use HEEn, three questions, and a worked example | Whether to use HEEn or open another tool |
 | What exactly does HEEn help me decide? | Define scope | All readers | [Status and evidence](#status-and-evidence); [central question](#the-question-heen-answers) | Whether HEEn is a suitable starting point |
 | Should I train, hire, connect people, or change working conditions? | Select a response | Owner, manager | [Differential diagnosis](#diagnose-from-symptom-to-supported-explanation): missing capability, insufficient capacity, disconnected capability, or blocked application, alone or together; [owner record](#owner-decision-record) | Which option to test, approve, or defer |
 | How do I know capability exists? | Establish capability evidence | Practitioner, researcher | [Diagnose](#diagnose-from-symptom-to-supported-explanation) | Whether an enablement explanation is plausible |
@@ -143,7 +145,7 @@ Read the document in sequence only if useful. Follow the question map when you h
 | What do the practice cases establish? | Judge practice evidence | Researcher, practitioner | [Case studies](#relationship-to-the-hee-case-studies-practice-record) | Whether an example informs a hypothesis or warrants a new test |
 | What is HEEn’s contribution beyond existing explanations? | Position the proposal | Researcher | [Related approaches](#theory-and-contribution) | Which contribution remains defensible |
 | What would support, narrow, or falsify HEEn? | Design a fair test | Researcher | [Open questions](#research-agenda-and-tests) | Which study to run and what claim to revise |
-| Which HEE repository should I read next? | Route onward | All readers | [Go further](#go-further) | Where to continue without reading every repository |
+| Which HEE repository should I read next? | Route onward | All readers | [Further exploration](#go-further) | Where to continue without reading every repository |
 | I am capable but blocked. What should I ask for? | Name a barrier | Employees and team members | [Six enablement pillars](#six-enablement-pillars): what each pillar looks like at the point of use | Which barrier to name to the manager, with what evidence |
 
 *Not sure where to begin? [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each.*
@@ -466,13 +468,15 @@ These questions are still open. Each needs a fair test before HEEn can claim mor
 - Does the restriction change before application improves?
 - Can readers find what they need faster in this guide?
 
-The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire HEEn are in Research notes: [HEEn: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#heen-research-agenda-and-tests). You do not need them to use HEEn. To try HEEn in your own setting now, use the learner exercise in [Go further](#go-further).
+The study designs, test tables, coding sheet, reliability procedure, and what would narrow or retire HEEn are in Research notes: [HEEn: research agenda and tests](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#heen-research-agenda-and-tests). You do not need them to use HEEn. To try HEEn in your own setting now, use the learner exercise in [Further exploration](#go-further).
 
 <a id="minimum-study-protocol"></a>
 The minimum study protocol is also in Research notes: [Minimum study protocol](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#minimum-study-protocol).
 
 
-## Go further
+<a id="go-further"></a>
+
+## Further exploration
 
 Choose the destination that answers your next question. You need not read every repository.
 
